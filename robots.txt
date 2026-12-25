@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gumuslercorbaevi.com/sitemap.xml
