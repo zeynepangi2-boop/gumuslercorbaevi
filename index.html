@@ -33,7 +33,7 @@ h2{font-weight:800;font-size:clamp(36px,4.3vw,64px);line-height:1.06;letter-spac
 .acik .metin,.bej .metin{color:#55413A}
 .koyu .metin{color:#E4D9CA}
 .ust{position:sticky;top:0;z-index:6;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:24px;min-height:76px;padding:0 clamp(20px, 5vw, 80px);background:#F7F3ED;color:#280B0F;box-shadow:0 1px 0 #D9CBB6,0 12px 30px -14px rgba(28,7,10,.55)}
-.ust nav{display:flex;gap:26px;font-size:16px;font-weight:500}
+.ust nav{display:flex;gap:clamp(16px,1.7vw,28px);font-size:16px;font-weight:500;white-space:nowrap}
 .ust a{text-decoration:none}
 .ust nav a{padding:12px 0}
 .ust nav a:hover{color:#8D3A3C}
@@ -63,7 +63,7 @@ h2{font-weight:800;font-size:clamp(36px,4.3vw,64px);line-height:1.06;letter-spac
 .grup ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:11px;font-size:18px}
 .kunye{position:relative;display:flex;flex-wrap:wrap;gap:8px 44px;padding:22px clamp(20px, 5vw, 80px);font-weight:600;font-size:17px;color:#E8DBC8;background:rgba(28,7,10,.88);box-shadow:inset 0 1px 0 rgba(198,179,154,.35)}
 .muhur{position:fixed;right:24px;bottom:24px;z-index:5;width:96px;height:96px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:700;font-size:16px;line-height:1.15;text-decoration:none;color:#FFF8F0;background:linear-gradient(180deg,#9A4245,#641C25);box-shadow:inset 0 1px 0 rgba(255,220,205,.4),inset 0 0 0 5px rgba(40,11,15,.35),inset 0 0 0 6px rgba(198,179,154,.6),0 16px 30px -6px rgba(28,7,10,.8)}
-@media(max-width:1120px){.ust{grid-template-columns:auto 1fr}.ust nav{display:none}.carte{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:1220px){.ust{grid-template-columns:auto 1fr}.ust nav{display:none}.carte{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:800px){.iki,.genis{grid-template-columns:minmax(0,1fr)}.isim{font-size:14px;letter-spacing:.1em}.ara{font-size:15px}.ust{gap:12px;min-height:64px}section{scroll-margin-top:64px}.muhur{width:80px;height:80px;right:14px;bottom:14px;font-size:15px}.perde{background:linear-gradient(180deg,rgba(40,11,15,.8),rgba(40,11,15,.72) 55%,rgba(28,7,10,.9))!important}}
 @media(max-width:520px){.carte{grid-template-columns:minmax(0,1fr)}.plaka{padding:26px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
