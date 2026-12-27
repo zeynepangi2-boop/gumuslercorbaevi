@@ -39,8 +39,8 @@ h2{font-weight:800;font-size:clamp(36px,4.3vw,64px);line-height:1.06;letter-spac
 .ust a{text-decoration:none}
 .ust nav a{padding:12px 0}
 .ust nav a:hover{color:#D9C5A6}
-.isim{font-weight:800;font-size:19px;letter-spacing:.2em;white-space:nowrap;padding:12px 0}
-.ara{justify-self:end;font-weight:700;font-size:17px;padding:12px 0;white-space:nowrap}
+.isim{font-weight:800;font-size:clamp(15px,1.25vw,19px);letter-spacing:.16em;white-space:nowrap;padding:12px 0}
+.isim{justify-self:start}.ara{justify-self:end;font-weight:700;font-size:17px;padding:12px 0;white-space:nowrap}
 .cerceve{position:relative;overflow:hidden;border-radius:14px;background:#280B0F;box-shadow:0 34px 60px -22px rgba(28,7,10,.75),0 4px 10px rgba(28,7,10,.3)}
 .cerceve::after{content:"";position:absolute;inset:0;border-radius:14px;box-shadow:inset 0 0 0 1px rgba(198,179,154,.5),inset 0 1px 0 1px rgba(255,240,220,.22);pointer-events:none}
 .dugme{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 30px;box-sizing:border-box;border:0;border-radius:10px;font:700 17px/1.2 Inter, 'Helvetica Neue', Arial, sans-serif;text-decoration:none;cursor:pointer;color:#FFF8F0;background:linear-gradient(180deg,#9A4245,#752E30);box-shadow:inset 0 1px 0 rgba(255,220,205,.38),inset 0 -2px 0 rgba(28,7,10,.45),0 14px 26px -10px rgba(28,7,10,.8)}
@@ -74,14 +74,15 @@ h2{font-weight:800;font-size:clamp(36px,4.3vw,64px);line-height:1.06;letter-spac
 .acilis h1{margin:clamp(26px,4vh,44px) 0 clamp(28px,4.4vh,48px);font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:clamp(23px,2.3vw,34px);line-height:1.3;color:#EFE4D2;text-wrap:balance}
 .secim{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
 @media(prefers-reduced-motion:no-preference){
-.sahne{animation:sahne 3.4s .5s cubic-bezier(.2,.7,.2,1) both}
+.sahne{animation:sahne 3.4s .5s cubic-bezier(.2,.7,.2,1) both,nefes 9s 3.9s ease-in-out infinite alternate}
 .logo{animation:dogus 1.5s .15s cubic-bezier(.2,.7,.2,1) both}
-.isik{animation:isik 1.7s 1.1s ease-in-out both}
+.isik{animation:isik 1.5s 1.2s linear infinite both}
 .acilis h1,.secim,.kunye{animation:belir 1.1s 1.5s ease-out both}
 }
 @keyframes sahne{from{opacity:0;transform:scale(1.09)}to{opacity:1;transform:none}}
 @keyframes dogus{from{opacity:0;transform:scale(.95);filter:blur(7px)}to{opacity:1;transform:none;filter:none}}
-@keyframes isik{0%{opacity:0;background-position:130% 0}20%,80%{opacity:1}100%{opacity:0;background-position:-30% 0}}
+@keyframes isik{0%{opacity:0;background-position:130% 0;animation-timing-function:ease-in-out}12%{opacity:1}68%{opacity:1}80%,100%{opacity:0;background-position:-30% 0}}
+@keyframes nefes{from{transform:none}to{transform:scale(1.07)}}
 @keyframes belir{from{opacity:0}to{opacity:1}}
 @supports(animation-timeline:scroll()){
 .ust{animation:ustzemin linear both;animation-timeline:scroll();animation-range:40vh 75vh}
@@ -90,7 +91,7 @@ h2{font-weight:800;font-size:clamp(36px,4.3vw,64px);line-height:1.06;letter-spac
 @keyframes ustzemin{from{background:rgba(40,11,15,0);box-shadow:none}to{background:#280B0F;box-shadow:0 1px 0 rgba(198,179,154,.35),0 14px 30px -14px rgba(28,7,10,.8)}}
 @keyframes isim{from{opacity:0;visibility:hidden}to{opacity:1;visibility:visible}}
 .muhur{position:fixed;right:24px;bottom:24px;z-index:5;width:96px;height:96px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:700;font-size:16px;line-height:1.15;text-decoration:none;color:#FFF8F0;background:linear-gradient(180deg,#9A4245,#641C25);box-shadow:inset 0 1px 0 rgba(255,220,205,.4),inset 0 0 0 5px rgba(40,11,15,.35),inset 0 0 0 6px rgba(198,179,154,.6),0 16px 30px -6px rgba(28,7,10,.8)}
-@media(max-width:1220px){.ust{grid-template-columns:auto 1fr}.ust nav{display:none}.carte{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:1080px){.ust{grid-template-columns:auto 1fr}.ust nav{display:none}.carte{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:800px){.iki,.genis{grid-template-columns:minmax(0,1fr)}.isim{font-size:14px;letter-spacing:.1em}.ara{font-size:15px}.ust{gap:12px;height:64px;margin-bottom:-64px}.kunye span:last-child{display:none}.kunye{flex-direction:column;align-items:center;font-size:15px;padding-bottom:26px}section{scroll-margin-top:64px}.muhur{width:80px;height:80px;right:14px;bottom:14px;font-size:15px}}
 @media(max-width:520px){.carte{grid-template-columns:minmax(0,1fr)}.plaka{padding:26px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -101,10 +102,10 @@ h2{font-weight:800;font-size:clamp(36px,4.3vw,64px);line-height:1.06;letter-spac
 <div style="font-family: Inter, 'Helvetica Neue', Arial, sans-serif; font-size: 18px; line-height: 1.55; overflow-x: clip">
 
 <header class="ust">
+<a class="isim" href="#basa">GÜMÜŞLER ÇORBA EVİ</a>
 <nav aria-label="Sayfa bölümleri">
 <a href="#corbalar">Çorbalar</a><a href="#menu">Menü</a><a href="#halk-gunu">Halk Günü</a><a href="#hakkimizda">Hakkımızda</a><a href="#adres">Adres</a>
 </nav>
-<a class="isim" href="#basa">GÜMÜŞLER ÇORBA EVİ</a>
 <a class="ara" href="tel:+902167715553">0216 771 55 53</a>
 </header>
 
@@ -157,7 +158,7 @@ h2{font-weight:800;font-size:clamp(36px,4.3vw,64px);line-height:1.06;letter-spac
 <section id="menu" class="koyu" style="padding: clamp(80px, 9vw, 150px) clamp(20px, 5vw, 80px)">
 <div style="max-width: 1360px; margin: 0 auto">
 <div class="iki" style="align-items: center">
-<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 28px">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 28px">
 <h2>Günün menüsü: ana yemeklerimiz her gün değişir</h2>
 <p class="metin">Bugün tezgâhta hangi yemeklerin olduğunu telefonda sorabilirsiniz.</p>
 <a class="dugme" href="tel:+902167715553">Bugünün yemeklerini sor</a>
@@ -209,7 +210,7 @@ h2{font-weight:800;font-size:clamp(36px,4.3vw,64px);line-height:1.06;letter-spac
 <section id="adres" class="bej" style="padding: clamp(80px, 9vw, 140px) clamp(20px, 5vw, 80px)">
 <div class="iki genis" style="align-items: center">
 <div class="cerceve" style="aspect-ratio: 21 / 10; "><img src="medya/cephe.jpg" alt="Gümüşler Çorba Evi’nin Olimpiyat Caddesi’ndeki dış cephesi" loading="lazy" style="width: 100%; height: 100%; object-fit: cover"></div>
-<div style="font-size: 20px; line-height: 1.5">
+<div style="font-size: 20px; line-height: 1.5; text-align: center">
 <h2 style="margin-bottom: 28px">Bekleriz</h2>
 <p style="margin: 0 0 20px">Olimpiyat Cad. No:64<br>Çınardere, Pendik, İstanbul</p>
 <p style="margin: 0 0 20px">7 gün 24 saat açık</p>
